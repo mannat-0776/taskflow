@@ -1,6 +1,8 @@
-# TaskFlow
-
-**Plan smarter. Stay organized. Get things done.**
+<div align="center">
+  <img src="./public/taskflow-logo.svg" alt="TaskFlow Logo" width="64" height="64" />
+  <h1>TaskFlow</h1>
+  <p><strong>Plan smarter. Stay organized. Get things done.</strong></p>
+</div>
 
 TaskFlow is a production-grade, full-stack personal task management and multi-user collaboration web application built with React, TypeScript, Tailwind CSS, Express, and Google Gemini AI.
 
@@ -51,6 +53,8 @@ TaskFlow is a modern workspace designed to eliminate cognitive overload through 
 
 ```text
 TaskFlow/
+├── public/
+│   └── taskflow-logo.svg     # TaskFlow SVG logo icon
 ├── server.ts                 # Express server with Vite middleware & Gemini API proxy routes
 ├── package.json              # Dependencies & build scripts
 ├── tsconfig.json             # TypeScript configuration
