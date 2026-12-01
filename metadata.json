@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "A clean, minimal personal task management dashboard to organize, prioritize, filter, and track daily tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
