@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./public/taskflow-logo.svg" alt="TaskFlow Logo" width="64" height="64" />
-  <h1>TaskFlow</h1> https://ai.studio/apps/d7afba62-df2a-4dfd-887e-8b54cdb6b51f 
+  <h1>TaskFlow</h1> 
   <p><strong>Plan smarter. Stay organized. Get things done.</strong></p>
 </div>
 
